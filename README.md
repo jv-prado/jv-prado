@@ -21,8 +21,8 @@ I build and lead the development of web, desktop and mobile applications, with h
       Desktop app that reads your save in real time for <b>Ocarina of Time (remake)</b>, <b>Breath of the Wild</b> and <b>Tears of the Kingdom</b>, with a 100% checklist, an interactive map with Link's live position, an in-game overlay, a second screen on your phone and a Steam Deck plugin. Available in 12 languages.
       <br /><br />
       <a href="https://github.com/jv-prado/hyrule-tracker/releases"><img src="https://img.shields.io/badge/installs-7%2C000%2B-2ea043?style=for-the-badge" alt="7,000+ installs" /></a>
-      <a href="https://github.com/jv-prado/hyrule-tracker/stargazers"><img src="https://img.shields.io/github/stars/jv-prado/hyrule-tracker?style=for-the-badge&color=e3b341" alt="Stars" /></a>
-      <a href="https://github.com/jv-prado/hyrule-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/jv-prado/hyrule-tracker?style=for-the-badge&label=version&color=1f6feb" alt="Latest version" /></a>
+      <a href="https://github.com/jv-prado/hyrule-tracker/stargazers"><img src="https://img.shields.io/badge/stars-100%2B-e3b341?style=for-the-badge&logo=github" alt="100+ stars" /></a>
+      <a href="https://github.com/jv-prado/hyrule-tracker"><img src="https://img.shields.io/badge/view_on-GitHub-1f6feb?style=for-the-badge&logo=github" alt="View on GitHub" /></a>
     </td>
   </tr>
 </table>
