@@ -50,7 +50,7 @@ Next.js • NestJS • React (Vite) • React Native (Expo) • Electron • Typ
 | Bancos de dados | MongoDB • PostgreSQL |
 | Mensageria e filas | BullMQ • RabbitMQ |
 | Cache | Redis |
-| Pagamentos | Stripe (Connect • Terminal • Webhooks • Subscriptions) |
+| Pagamentos | Stripe (Connect • Terminal • Webhooks • Subscriptions) • Stone |
 | Storage | AWS S3 |
 | IA e Automações | LLMs • Agentes de IA • MCP • RAG • AI Integrations • n8n |
 | Infraestrutura | Docker • AWS • Vercel • GitHub Actions • OpenTelemetry • Grafana |
