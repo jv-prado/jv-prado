@@ -12,13 +12,16 @@ Desenvolvimento e liderança técnica de aplicações web, desktop e mobile, com
 
 ### 🗡️ Hyrule Tracker
 
-<a href="https://github.com/jv-prado/hyrule-tracker">
-  <img src="https://raw.githubusercontent.com/jv-prado/hyrule-tracker/master/src/renderer/public/brand/icon-256.png" width="96" align="left" alt="Hyrule Tracker" />
-</a>
-
-App desktop que lê o save em tempo real de **Ocarina of Time (remake)**, **Breath of the Wild** e **Tears of the Kingdom** e mostra checklist 100%, mapa interativo com a posição de Link ao vivo, overlay no jogo, segunda tela no celular e plugin para Steam Deck. Disponível em 12 idiomas.
-
-<br clear="left" />
+<table>
+  <tr>
+    <td width="112" align="center" valign="middle">
+      <a href="https://github.com/jv-prado/hyrule-tracker"><img src="https://raw.githubusercontent.com/jv-prado/hyrule-tracker/master/src/renderer/public/brand/icon-256.png" width="96" alt="Hyrule Tracker" /></a>
+    </td>
+    <td valign="middle">
+      App desktop que lê o save em tempo real de <b>Ocarina of Time (remake)</b>, <b>Breath of the Wild</b> e <b>Tears of the Kingdom</b> e mostra checklist 100%, mapa interativo com a posição de Link ao vivo, overlay no jogo, segunda tela no celular e plugin para Steam Deck. Disponível em 12 idiomas.
+    </td>
+  </tr>
+</table>
 
 <p>
   <a href="https://github.com/jv-prado/hyrule-tracker/releases"><img src="https://img.shields.io/badge/instalações-7.000%2B-2ea043?style=for-the-badge" alt="Mais de 7.000 instalações" /></a>
@@ -30,11 +33,16 @@ Electron · React · TypeScript · Windows, Linux e Steam Deck
 
 ### 🎮 Lilo AI
 
-<img src="assets/lilo-ai.png" width="96" align="left" alt="Lilo AI" />
-
-App desktop para **League of Legends** que automatiza a preparação da partida: na seleção de campeões, aplica **runas, build de itens e feitiços** sozinho e mostra os picks e o confronto da sua rota. Durante o jogo, **overlays** trazem as informações da partida na tela. Tier list diária por elo.
-
-<br clear="left" />
+<table>
+  <tr>
+    <td width="112" align="center" valign="middle">
+      <img src="assets/lilo-ai.png" width="96" alt="Lilo AI" />
+    </td>
+    <td valign="middle">
+      App desktop para <b>League of Legends</b> que automatiza a preparação da partida: na seleção de campeões, aplica <b>runas, build de itens e feitiços</b> sozinho e mostra os picks e o confronto da sua rota. Durante o jogo, <b>overlays</b> trazem as informações da partida na tela. Tier list diária por elo.
+    </td>
+  </tr>
+</table>
 
 Electron · React · TypeScript · Python · Node.js · PostgreSQL
 
