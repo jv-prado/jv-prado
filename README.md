@@ -17,7 +17,7 @@ App desktop que lê o save de **Ocarina of Time (remake)**, **Breath of the Wild
 <br clear="left" />
 
 <p>
-  <a href="https://github.com/jv-prado/hyrule-tracker/releases"><img src="https://img.shields.io/badge/downloads-6.000%2B-2ea043?style=for-the-badge" alt="Mais de 6.000 downloads" /></a>
+  <a href="https://github.com/jv-prado/hyrule-tracker/releases"><img src="https://img.shields.io/badge/instalações-6.000%2B-2ea043?style=for-the-badge" alt="Mais de 6.000 instalações" /></a>
   <a href="https://github.com/jv-prado/hyrule-tracker/stargazers"><img src="https://img.shields.io/github/stars/jv-prado/hyrule-tracker?style=for-the-badge&color=e3b341" alt="Estrelas" /></a>
   <a href="https://github.com/jv-prado/hyrule-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/jv-prado/hyrule-tracker?style=for-the-badge&label=versão" alt="Última versão" /></a>
 </p>
