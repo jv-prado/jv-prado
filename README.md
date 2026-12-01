@@ -2,8 +2,6 @@
 
 🖥️ Desenvolvedor Full Stack & Professor · 📍 Jaú - SP, Brasil
 
-Criador do **[Hyrule Tracker](https://github.com/jv-prado/hyrule-tracker)**, companheiro de 100% para Zelda usado por milhares de jogadores no mundo todo.
-
 ---
 
 ### 🗡️ Em destaque: Hyrule Tracker
@@ -19,7 +17,7 @@ App desktop que lê o save de **Ocarina of Time (remake)**, **Breath of the Wild
 <p>
   <a href="https://github.com/jv-prado/hyrule-tracker/releases"><img src="https://img.shields.io/badge/instalações-6.000%2B-2ea043?style=for-the-badge" alt="Mais de 6.000 instalações" /></a>
   <a href="https://github.com/jv-prado/hyrule-tracker/stargazers"><img src="https://img.shields.io/github/stars/jv-prado/hyrule-tracker?style=for-the-badge&color=e3b341" alt="Estrelas" /></a>
-  <a href="https://github.com/jv-prado/hyrule-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/jv-prado/hyrule-tracker?style=for-the-badge&label=versão" alt="Última versão" /></a>
+  <a href="https://github.com/jv-prado/hyrule-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/jv-prado/hyrule-tracker?style=for-the-badge&label=vers%C3%A3o&color=1f6feb" alt="Última versão" /></a>
 </p>
 
 Electron · React · TypeScript · Windows, Linux e Steam Deck
