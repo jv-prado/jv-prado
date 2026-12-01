@@ -1,14 +1,14 @@
 # 💻 João Victor Prado
 
-🖥️ Desenvolvedor Full Stack · 📍 Jaú - SP, Brasil
+🖥️ Full Stack Developer · 📍 Jaú, SP, Brazil
 
-Desenvolvimento e liderança técnica de aplicações web, desktop e mobile, com experiência em LLMs, agentes de IA, Agentic Workflows, RAG, MCP, tool calling e automação, aplicando essas tecnologias na construção de soluções inteligentes, otimização de processos e desenvolvimento de novas funcionalidades e produtos.
+I build and lead the development of web, desktop and mobile applications, with hands-on experience in LLMs, AI agents, agentic workflows, RAG, MCP, tool calling and automation, using them to build smart solutions, streamline processes and ship new features and products.
 
-[📄 Ver CV](https://portfoliodev-pink.vercel.app/curriculo-joao.pdf)
+[📄 View my CV](https://portfoliodev-pink.vercel.app/curriculo-joao.pdf)
 
 ---
 
-## ⭐ Projetos em destaque
+## ⭐ Featured projects
 
 ### 🗡️ Hyrule Tracker
 
@@ -18,16 +18,14 @@ Desenvolvimento e liderança técnica de aplicações web, desktop e mobile, com
       <a href="https://github.com/jv-prado/hyrule-tracker"><img src="https://raw.githubusercontent.com/jv-prado/hyrule-tracker/master/src/renderer/public/brand/icon-256.png" width="96" alt="Hyrule Tracker" /></a>
     </td>
     <td valign="middle">
-      App desktop que lê o save em tempo real de <b>Ocarina of Time (remake)</b>, <b>Breath of the Wild</b> e <b>Tears of the Kingdom</b> e mostra checklist 100%, mapa interativo com a posição de Link ao vivo, overlay no jogo, segunda tela no celular e plugin para Steam Deck. Disponível em 12 idiomas.
+      Desktop app that reads your save in real time for <b>Ocarina of Time (remake)</b>, <b>Breath of the Wild</b> and <b>Tears of the Kingdom</b>, with a 100% checklist, an interactive map with Link's live position, an in-game overlay, a second screen on your phone and a Steam Deck plugin. Available in 12 languages.
+      <br /><br />
+      <a href="https://github.com/jv-prado/hyrule-tracker/releases"><img src="https://img.shields.io/badge/installs-7%2C000%2B-2ea043?style=for-the-badge" alt="7,000+ installs" /></a>
+      <a href="https://github.com/jv-prado/hyrule-tracker/stargazers"><img src="https://img.shields.io/github/stars/jv-prado/hyrule-tracker?style=for-the-badge&color=e3b341" alt="Stars" /></a>
+      <a href="https://github.com/jv-prado/hyrule-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/jv-prado/hyrule-tracker?style=for-the-badge&label=version&color=1f6feb" alt="Latest version" /></a>
     </td>
   </tr>
 </table>
-
-<p>
-  <a href="https://github.com/jv-prado/hyrule-tracker/releases"><img src="https://img.shields.io/badge/instalações-7.000%2B-2ea043?style=for-the-badge" alt="Mais de 7.000 instalações" /></a>
-  <a href="https://github.com/jv-prado/hyrule-tracker/stargazers"><img src="https://img.shields.io/github/stars/jv-prado/hyrule-tracker?style=for-the-badge&color=e3b341" alt="Estrelas" /></a>
-  <a href="https://github.com/jv-prado/hyrule-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/jv-prado/hyrule-tracker?style=for-the-badge&label=vers%C3%A3o&color=1f6feb" alt="Última versão" /></a>
-</p>
 
 ### 🎮 Lilo AI
 
@@ -37,14 +35,14 @@ Desenvolvimento e liderança técnica de aplicações web, desktop e mobile, com
       <img src="assets/lilo-ai.png" width="96" alt="Lilo AI" />
     </td>
     <td valign="middle">
-      App desktop para <b>League of Legends</b> que automatiza a preparação da partida: na seleção de campeões, aplica <b>runas, build de itens e feitiços</b> sozinho e mostra os picks e o confronto da sua rota. Durante o jogo, <b>overlays</b> trazem as informações da partida na tela. Tier list diária por elo.
+      Desktop app for <b>League of Legends</b> that automates your match prep: during champion select it applies <b>runes, item builds and summoner spells</b> for you and shows the picks and your lane matchup. In game, <b>overlays</b> put match info on screen. Daily tier list by rank.
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Stack Principal
+### 🛠️ Main stack
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" title="Next.js" />&nbsp;&nbsp;
@@ -62,7 +60,7 @@ Next.js • NestJS • React (Vite) • TanStack Start • React Native (Expo) �
 
 ---
 
-### 📫 Entre em contato
+### 📫 Get in touch
 
 - [LinkedIn](https://linkedin.com/in/jvprado1)
 - [Email](mailto:jv_prado@outlook.com)
