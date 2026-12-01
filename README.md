@@ -35,27 +35,14 @@ Electron · React · TypeScript · Windows, Linux e Steam Deck
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" height="40" alt="NestJS" title="NestJS" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" alt="React" title="React" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="40" alt="Vite" title="Vite" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tanstack/FF4154" height="40" alt="TanStack Start" title="TanStack Start" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" height="40" alt="React Native" title="React Native" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" height="40" alt="Expo" title="Expo" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" height="40" alt="Electron" title="Electron" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" title="TypeScript" />
 </p>
 
-Next.js • NestJS • React (Vite) • React Native (Expo) • Electron • TypeScript
-
-### ⚙️ Tecnologias e Ferramentas
-
-| Área | Tecnologias |
-|---|---|
-| Bancos de dados | MongoDB • PostgreSQL |
-| Mensageria e filas | BullMQ • RabbitMQ |
-| Cache | Redis |
-| Pagamentos | Stripe (Connect • Terminal • Webhooks • Subscriptions) • Stone |
-| Storage | AWS S3 |
-| IA e Automações | LLMs • Agentes de IA • MCP • RAG • AI Integrations • n8n |
-| Infraestrutura | Docker • AWS • Vercel • GitHub Actions • OpenTelemetry • Grafana |
-| Testes | Jest |
-| Ferramentas | Git/GitHub • Figma |
+Next.js • NestJS • React (Vite) • TanStack Start • React Native (Expo) • Electron • TypeScript
 
 ---
 
