@@ -8,7 +8,9 @@ Desenvolvimento e liderança técnica de aplicações web, desktop e mobile, com
 
 ---
 
-### 🗡️ Em destaque: Hyrule Tracker
+## ⭐ Projetos em destaque
+
+### 🗡️ Hyrule Tracker
 
 <a href="https://github.com/jv-prado/hyrule-tracker">
   <img src="https://raw.githubusercontent.com/jv-prado/hyrule-tracker/master/src/renderer/public/brand/icon-256.png" width="96" align="left" alt="Hyrule Tracker" />
@@ -25,6 +27,16 @@ App desktop que lê o save em tempo real de **Ocarina of Time (remake)**, **Brea
 </p>
 
 Electron · React · TypeScript · Windows, Linux e Steam Deck
+
+### 🎮 Lilo AI
+
+<img src="assets/lilo-ai.png" width="96" align="left" alt="Lilo AI" />
+
+App desktop para **League of Legends** que automatiza a preparação da partida: na seleção de campeões, aplica **runas, build de itens e feitiços** sozinho e mostra os picks e o confronto da sua rota. Durante o jogo, **overlays** trazem as informações da partida na tela. Tier list diária por elo e assinatura pelo Stripe. Usa só as APIs oficiais da Riot.
+
+<br clear="left" />
+
+Electron · React · TypeScript · Python · Node.js · PostgreSQL · Stripe
 
 ---
 
