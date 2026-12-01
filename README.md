@@ -32,11 +32,11 @@ Electron · React · TypeScript · Windows, Linux e Steam Deck
 
 <img src="assets/lilo-ai.png" width="96" align="left" alt="Lilo AI" />
 
-App desktop para **League of Legends** que automatiza a preparação da partida: na seleção de campeões, aplica **runas, build de itens e feitiços** sozinho e mostra os picks e o confronto da sua rota. Durante o jogo, **overlays** trazem as informações da partida na tela. Tier list diária por elo e assinatura pelo Stripe. Usa só as APIs oficiais da Riot.
+App desktop para **League of Legends** que automatiza a preparação da partida: na seleção de campeões, aplica **runas, build de itens e feitiços** sozinho e mostra os picks e o confronto da sua rota. Durante o jogo, **overlays** trazem as informações da partida na tela. Tier list diária por elo.
 
 <br clear="left" />
 
-Electron · React · TypeScript · Python · Node.js · PostgreSQL · Stripe
+Electron · React · TypeScript · Python · Node.js · PostgreSQL
 
 ---
 
