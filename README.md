@@ -1,6 +1,10 @@
 # 💻 João Victor Prado
 
-🖥️ Desenvolvedor Full Stack & Professor · 📍 Jaú - SP, Brasil
+🖥️ Desenvolvedor Full Stack · 📍 Jaú - SP, Brasil
+
+Desenvolvimento e liderança técnica de aplicações web, desktop e mobile, com experiência em LLMs, agentes de IA, Agentic Workflows, RAG, MCP, tool calling e automação, aplicando essas tecnologias na construção de soluções inteligentes, otimização de processos e desenvolvimento de novas funcionalidades e produtos.
+
+[📄 Ver CV](https://portfoliodev-pink.vercel.app/curriculo-joao.pdf)
 
 ---
 
@@ -24,29 +28,34 @@ Electron · React · TypeScript · Windows, Linux e Steam Deck
 
 ---
 
-### 👨‍🏫 Sobre mim
-
-Atuo no desenvolvimento de soluções digitais e na educação, com experiência em Robótica, Educação Digital, Música e Arte, unindo tecnologia e criatividade numa abordagem multidisciplinar.
-
-Proativo, colaborativo e em constante evolução: aprendo novas ferramentas, aplico metodologias ágeis e me adapto a diferentes tecnologias conforme o projeto pede.
-
-[📄 Ver CV](https://portfoliodev-pink.vercel.app/curriculo-joao.pdf)
-
----
-
-### 🚀 Principais Tecnologias
+### 🛠️ Stack Principal
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" alt="React" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" height="40" alt="Astro" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" height="40" alt="Electron" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" height="40" alt="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" height="40" alt="Express" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" title="Next.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" height="40" alt="NestJS" title="NestJS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="40" alt="Vite" title="Vite" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" height="40" alt="React Native" title="React Native" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" height="40" alt="Expo" title="Expo" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" height="40" alt="Electron" title="Electron" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" title="TypeScript" />
 </p>
+
+Next.js • NestJS • React (Vite) • React Native (Expo) • Electron • TypeScript
+
+### ⚙️ Tecnologias e Ferramentas
+
+| Área | Tecnologias |
+|---|---|
+| Bancos de dados | MongoDB • PostgreSQL |
+| Mensageria e filas | BullMQ • RabbitMQ |
+| Cache | Redis |
+| Pagamentos | Stripe (Connect • Terminal • Webhooks • Subscriptions) |
+| Storage | AWS S3 |
+| IA e Automações | LLMs • Agentes de IA • MCP • RAG • AI Integrations • n8n |
+| Infraestrutura | Docker • AWS • Vercel • GitHub Actions • OpenTelemetry • Grafana |
+| Testes | Jest |
+| Ferramentas | Git/GitHub • Figma |
 
 ---
 
