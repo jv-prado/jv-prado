@@ -29,8 +29,6 @@ Desenvolvimento e liderança técnica de aplicações web, desktop e mobile, com
   <a href="https://github.com/jv-prado/hyrule-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/jv-prado/hyrule-tracker?style=for-the-badge&label=vers%C3%A3o&color=1f6feb" alt="Última versão" /></a>
 </p>
 
-Electron · React · TypeScript · Windows, Linux e Steam Deck
-
 ### 🎮 Lilo AI
 
 <table>
@@ -43,8 +41,6 @@ Electron · React · TypeScript · Windows, Linux e Steam Deck
     </td>
   </tr>
 </table>
-
-Electron · React · TypeScript · Python · Node.js · PostgreSQL
 
 ---
 
