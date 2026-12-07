@@ -51,6 +51,8 @@ I build and lead the development of web, desktop and mobile applications, with h
     </td>
     <td valign="middle">
       Desktop app for <b>League of Legends</b> that automates your match prep: during champion select it applies <b>runes, item builds and summoner spells</b> for you and shows the picks and your lane matchup. In game, <b>overlays</b> put match info on screen. Daily tier list by rank.
+      <br /><br />
+      <img src="https://img.shields.io/badge/private-project-6e7681?style=for-the-badge&logo=lock&logoColor=white" alt="Private project" />
     </td>
   </tr>
 </table>
