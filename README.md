@@ -27,6 +27,21 @@ I build and lead the development of web, desktop and mobile applications, with h
   </tr>
 </table>
 
+### 🎵 Track by Track
+
+<table>
+  <tr>
+    <td width="112" align="center" valign="middle">
+      <a href="https://trackbytrack.app/"><img src="assets/track-by-track.png" width="96" alt="Track by Track" /></a>
+    </td>
+    <td valign="middle">
+      Web platform for music lovers to <b>rate albums track by track</b> and keep a detailed record of their listening. Search any album through the <b>Spotify API</b>, score each track, follow other users, compare ratings and explore the community's <b>top albums</b> and rankings by genre.
+      <br /><br />
+      <a href="https://trackbytrack.app/"><img src="https://img.shields.io/badge/live-trackbytrack.app-8b17f5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live at trackbytrack.app" /></a>
+    </td>
+  </tr>
+</table>
+
 ### 🎮 Lilo AI
 
 <table>
